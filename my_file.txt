@@ -1,0 +1,2 @@
+This is my first file for COMP 141.
+I am learning how to use Git and GitHub.
